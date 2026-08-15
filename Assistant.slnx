@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Assistant.API/Assistant.API.csproj" />
+    <Project Path="Assistant.Application/Assistant.Application.csproj" />
+    <Project Path="Assistant.Domain/Assistant.Domain.csproj" />
+    <Project Path="Assistant.Infrastructure/Assistant.Infrastructure.csproj" />
+  </Folder>
+</Solution>
